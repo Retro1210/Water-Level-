@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Users</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Registered Users</h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Favorite Color</th>
+            </tr>
+            {% for user in users %}
+                {% set data = user.strip().split(",") %}
+                <tr>
+                    <td>{{ data[0] }}</td>
+                    <td>{{ data[1] }}</td>
+                    <td style="color: {{ data[2] }}">{{ data[2] }}</td>
+                </tr>
+            {% endfor %}
+        </table>
+
+        <div class="link">
+            <a href="/forms">➕ Add another user</a>
+        </div>
+    </div>
+</body>
+</html>

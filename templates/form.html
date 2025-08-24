@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add User</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Add New User</h2>
+        <form method="POST">
+            <input type="text" name="username" placeholder="Enter name" required>
+            <input type="number" name="userage" placeholder="Enter age" required>
+            <label for="Sex">Choose your Sex:</label>
+            <select name="SEX" id="Sex" required>
+                <option value="MALE">MALE</option>
+                <option value="FEMALE">FEMALE</option>
+                <option value="TRANS">TRANS</option>
+                <option value="OTHER">OTHER</option>
+            </select>
+            <button type="submit">Submit</button>
+        </form>
+        <a href="/users">👥 View all users</a>
+    </div>
+</body>
+</html>
